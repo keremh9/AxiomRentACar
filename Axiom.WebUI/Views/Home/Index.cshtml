@@ -1,0 +1,297 @@
+﻿@model Axiom.WebUI.Models.MainPageViewModel
+
+<style>
+    /* Premium Tasarım CSS Dokunuşları */
+    .hero-section {
+        background: linear-gradient(135deg, #0a192f 0%, #0f172a 100%);
+        border-radius: 16px;
+        position: relative;
+        overflow: hidden;
+    }
+    .hover-card {
+        transition: all 0.3s ease-in-out;
+        border-radius: 16px !important;
+    }
+    .hover-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+    }
+    .stat-box {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+    }
+    .step-icon {
+        width: 60px;
+        height: 60px;
+        line-height: 60px;
+        background-color: #e0f2fe;
+        color: #0284c7;
+        border-radius: 50%;
+        display: inline-block;
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+    /* PNG Görseller İçin Profesyonel Arka Plan ve Hizalama */
+    .car-image-container {
+        height: 180px;
+        background-color: #ffffff;
+        border-top-left-radius: 16px;
+        border-top-right-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border-bottom: 1px solid #f1f5f9;
+    }
+    .car-image-container img {
+        max-height: 85%;
+        max-width: 90%;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+    .hover-card:hover .car-image-container img {
+        transform: scale(1.04);
+    }
+</style>
+
+<div class="p-5 mb-5 text-white hero-section shadow-lg">
+    <div class="row align-items-center position-relative" style="z-index: 2;">
+        <div class="col-lg-7 py-2">
+            <span class="badge bg-primary text-uppercase px-3 py-2 mb-3 tracking-widest fw-bold">Axiom Elite Fleet</span>
+            <h1 class="display-4 fw-extrabold text-uppercase lh-sm mb-3">Sürüş Deneyiminizi <br><span class="text-primary">Zirveye Taşıyın</span></h1>
+            <p class="fs-6 text-muted mb-4">Axiom Rent A Car ile sadece bir araç kiralamazsınız; güvenliği, konforu ve prestiji hayatınıza dahil edersiniz. Son model kurumsal filomuzu hemen keşfedin.</p>
+            <a href="#filo" class="btn btn-primary px-4 py-2 fw-bold rounded-3 shadow">Filoyu Keşfet <i class="fa-solid fa-arrow-down ms-2"></i></a>
+        </div>
+        <div class="col-lg-5 mt-4 mt-lg-0">
+            <div class="row g-3">
+                <div class="col-6">
+                    <div class="p-3 text-center stat-box">
+                        <h3 class="fw-bold text-primary mb-0">140+</h3>
+                        <small class="text-muted uppercase small">Aktif Premium Araç</small>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="p-3 text-center stat-box">
+                        <h3 class="fw-bold text-success mb-0">3K+</h3>
+                        <small class="text-muted uppercase small">Mutlu Müşteri</small>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="p-3 text-center stat-box">
+                        <h3 class="fw-bold text-warning mb-0">%100</h3>
+                        <small class="text-muted uppercase small">Güvenli Ödeme</small>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="p-3 text-center stat-box">
+                        <h3 class="fw-bold text-info mb-0">24/7</h3>
+                        <small class="text-muted uppercase small">Kesintisiz Asistans</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="position-absolute end-0 bottom-0 opacity-10 d-none d-lg-block" style="font-size: 240px; transform: rotate(-10deg); font-weight: 900; padding-right: 20px; user-select: none;">AXIOM</div>
+</div>
+
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="text-white p-3 shadow-sm d-flex align-items-center" style="border-radius: 12px; background-color: #0f172a !important; border-left: 5px solid #3b82f6;">
+            <div class="me-3 fs-4 text-primary"><i class="fa-solid fa-bullhorn animate-bounce"></i></div>
+            <div class="w-100">
+                <div class="carousel slide" data-bs-ride="carousel" id="campaignCarousel" data-bs-interval="4000">
+                    <div class="carousel-inner">
+                        @for (int i = 0; i < Model.Campaigns.Count; i++)
+                        {
+                            <div class="carousel-item @(i == 0 ? "active" : "")">
+                                <span class="fw-bold text-primary me-2">GÜNCEL KAMPANYA:</span> <span class="small font-monospace">@Model.Campaigns[i]</span>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-5 text-center">
+    <div class="col-12">
+        <h4 class="fw-bold text-dark text-uppercase mb-1">Kiralama Süreci Nasıl İşler?</h4>
+        <p class="text-muted small mb-4">3 basit adımda premium sürüş keyfini başlatın.</p>
+    </div>
+    <div class="col-md-4">
+        <div class="p-3">
+            <div class="step-icon shadow-sm"><i class="fa-solid fa-car"></i></div>
+            <h6 class="fw-bold text-dark">1. Aracını Seç</h6>
+            <p class="text-muted small px-3">Geniş filomuzdan bütçene ve zevkine en uygun son model aracı belirle.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="p-3">
+            <div class="step-icon shadow-sm" style="background-color: #fef3c7; color: #d97706;"><i class="fa-solid fa-calendar-check"></i></div>
+            <h6 class="fw-bold text-dark">2. Tarihleri Rezerve Et</h6>
+            <p class="text-muted small px-3">Çakışma önleyici akıllı sistemimizle müsait günleri seç and asistan notunu bırak.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="p-3">
+            <div class="step-icon shadow-sm" style="background-color: #dcfce7; color: #16a34a;"><i class="fa-solid fa-shield-halved"></i></div>
+            <h6 class="fw-bold text-dark">3. Güvenli Öde & Sür</h6>
+            <p class="text-muted small px-3">256-Bit korumalı Sanal POS ile ödemeni tamamla, aracın anında hazır olsun.</p>
+        </div>
+    </div>
+</div>
+
+<div class="card border-0 shadow-sm p-4 mb-5 bg-white shadow-sm" style="border-radius: 16px;">
+    <h5 class="fw-bold text-dark mb-3"><i class="fa-solid fa-sliders text-primary me-2"></i>Aradığınız Aracı Hemen Süzün</h5>
+    <form action="/Home/Index" method="get">
+        <div class="row g-3">
+            <div class="col-md-2">
+                <label class="form-label small text-muted fw-bold">Marka</label>
+                <input type="text" name="brand" class="form-control form-control-sm rounded-2" placeholder="Örn: BMW, Mercedes">
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small text-muted fw-bold">Araç Tipi</label>
+                <select name="vehicleType" class="form-select form-select-sm rounded-2">
+                    <option value="">Tümü</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Hatchback">Hatchback</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small text-muted fw-bold">Yakıt Türü</label>
+                <select name="fuelType" class="form-select form-select-sm rounded-2">
+                    <option value="">Tümü</option>
+                    <option value="Benzin">Benzin</option>
+                    <option value="Dizel">Dizel</option>
+                    <option value="Elektrik">Elektrik</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small text-muted fw-bold">Vites Türü</label>
+                <select name="transmissionType" class="form-select form-select-sm rounded-2">
+                    <option value="">Tümü</option>
+                    <option value="Otomatik">Otomatik</option>
+                    <option value="Manuel">Manuel</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small text-muted fw-bold">Min Fiyat (TL)</label>
+                <input type="number" name="minPrice" class="form-control form-control-sm rounded-2" placeholder="0">
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small text-muted fw-bold">Max Fiyat (TL)</label>
+                <input type="number" name="maxPrice" class="form-control form-control-sm rounded-2" placeholder="15000">
+            </div>
+            <div class="col-12 text-end mt-3 border-top pt-2">
+                <a href="/Home/Index" class="btn btn-light btn-sm px-3 rounded-2 text-secondary me-2">Temizle</a>
+                <button type="submit" class="btn btn-primary btn-sm px-4 rounded-2 fw-bold" style="background-color: #0a192f; border: none;">
+                    <i class="fa-solid fa-magnifying-glass me-1"></i> Sonuçları Filtrele
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div id="filo" class="row mb-4">
+    <div class="col-md-12 text-center">
+        <h3 class="fw-bold text-uppercase text-dark mb-1" style="letter-spacing: 1px;">PREMIUM ARAÇ FILOMUZ</h3>
+        <p class="text-muted small">Her segmentte kurumsal kalitemizi yansıtan kiralık araçlarımız.</p>
+        <div style="background-color: #1e3a8a; width: 60px; height: 3px; margin: 0 auto; border-radius: 2px;"></div>
+    </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+    @if (Model.FeaturedCars == null || !Model.FeaturedCars.Any())
+    {
+        <div class="col-12 text-center">
+            <div class="card p-5 border-0 shadow-sm bg-white" style="border-radius: 16px;">
+                <i class="fa-solid fa-car-rear text-muted display-4 mb-3"></i>
+                <h5 class="text-secondary">Aradığınız kriterlere uygun araç bulunamadı.</h5>
+            </div>
+        </div>
+    }
+    else
+    {
+        @foreach (var item in Model.FeaturedCars)
+        {
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm bg-white hover-card">
+                    
+                    <div class="car-image-container">
+                        @if (!string.IsNullOrEmpty(item.ImageUrl))
+                        {
+                            <img src="@item.ImageUrl" alt="@item.Brand @item.Model">
+                        }
+                        else
+                        {
+                            <div class="text-center text-muted py-4">
+                                <i class="fa-solid fa-car-side fa-3x mb-2 text-black-50"></i>
+                                <div style="font-size: 11px; font-weight: 600;">GÖRSEL HAZIRLANIYOR</div>
+                            </div>
+                        }
+                    </div>
+                    
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-1.5 rounded">@item.VehicleType</span>
+                            <span class="badge bg-success bg-opacity-10 text-success px-2.5 py-1.5">Müsait</span>
+                        </div>
+                        
+                        <h4 class="card-title fw-bold text-dark mb-1">@item.Brand <span class="text-muted fw-normal small">@item.Model (@item.Year)</span></h4>
+                        
+                        <div class="row g-2 my-3 text-center text-muted small border-top border-bottom py-2 bg-light rounded mx-0">
+                            <div class="col-4 border-end"><i class="fa-solid fa-gauge me-1 text-primary"></i>@item.Km.ToString("N0")</div>
+                            <div class="col-4 border-end"><i class="fa-solid fa-gas-pump me-1 text-primary"></i>@item.FuelType</div>
+                            <div class="col-4"><i class="fa-solid fa-gear me-1 text-primary"></i>@item.TransmissionType</div>
+                        </div>
+
+                        <div class="price-matrix small bg-light p-3 rounded mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span>Saatlik:</span><strong class="text-dark">@item.HourlyPrice.ToString("N0") TL</strong></div>
+                            <div class="d-flex justify-content-between mb-1"><span>Günlük:</span><strong class="text-success fw-bold">@item.DailyPrice.ToString("N0") TL</strong></div>
+                            <div class="d-flex justify-content-between mb-1"><span>Haftalık:</span><strong class="text-dark">@item.WeeklyPrice.ToString("N0") TL</strong></div>
+                        </div>
+
+                        <a href="/Car/CarDetails/@item.CarId" class="btn btn-primary w-100 rounded-3 py-2 fw-bold mt-2" style="background-color: #0a192f; border: none;">
+                            <i class="fa-solid fa-calendar-days me-2"></i>İncele & Kiralama Talebi
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-12 text-center">
+        <h4 class="fw-bold text-dark text-uppercase mb-1">Müşteri Deneyimleri</h4>
+        <p class="text-muted small">Axiom konforunu deneyimleyen iş dünyasından geri bildirimler.</p>
+    </div>
+    <div class="col-md-6">
+        <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 16px;">
+            <p class="text-muted italic small">"Şirketimiz için lüks segment operasyonel araç kiralama hizmeti aldık. Evrak süreçlerinin tamamen dijital olması ve Sanal POS ödemesinden hemen sonra aracın kapımıza gelmesi harikaydı."</p>
+            <div class="d-flex align-items-center mt-3">
+                <div class="bg-primary text-white rounded-circle text-center fw-bold me-2" style="width: 35px; height: 35px; line-height: 35px; font-size: 14px;">M</div>
+                <div>
+                    <h6 class="fw-bold mb-0 small text-dark">Mehmet Hakan</h6>
+                    <small class="text-muted text-xs" style="font-size: 11px;">Yazılım Mühendisi</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 16px;">
+            <p class="text-muted italic small">"Hafta sonu seyahatimiz için SUV kiraladık. Akıllı tarih çakışma önleyicisi sayesinde aracı tam zamanında sorunsuzca teslim aldık. Güven veren kurumsal bir yazılım altyapısı var."</p>
+            <div class="d-flex align-items-center mt-3">
+                <div class="bg-success text-white rounded-circle text-center fw-bold me-2" style="width: 35px; height: 35px; line-height: 35px; font-size: 14px;">İ</div>
+                <div>
+                    <h6 class="fw-bold mb-0 small text-dark">İlayda H.</h6>
+                    <small class="text-muted text-xs" style="font-size: 11px;">Sağlık Yöneticisi</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

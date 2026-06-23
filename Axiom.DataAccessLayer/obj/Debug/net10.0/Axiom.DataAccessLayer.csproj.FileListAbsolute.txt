@@ -1,0 +1,17 @@
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\bin\Debug\net10.0\Axiom.DataAccessLayer.deps.json
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\bin\Debug\net10.0\Axiom.DataAccessLayer.runtimeconfig.json
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\bin\Debug\net10.0\Axiom.DataAccessLayer.dll
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\bin\Debug\net10.0\Axiom.DataAccessLayer.pdb
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\bin\Debug\net10.0\Axiom.EntityLayer.dll
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\bin\Debug\net10.0\Axiom.EntityLayer.pdb
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.AssemblyInfo.cs
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.Da.8341243E.Up2Date
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.dll
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\refint\Axiom.DataAccessLayer.dll
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.pdb
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.genruntimeconfig.cache
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\ref\Axiom.DataAccessLayer.dll

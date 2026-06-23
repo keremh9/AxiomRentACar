@@ -1,0 +1,81 @@
+@model Axiom.EntityLayer.Concrete.Contact
+
+@{
+    ViewData["Title"] = "İletişim";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <div class="row g-4">
+            <!-- Sol Sütun: Kurumsal İrtibat Bilgileri -->
+            <div class="col-md-5">
+                <div class="card border-0 shadow-sm p-4 text-white h-100" style="background-color: #0a192f; border-radius: 12px;">
+                    <h4 class="fw-bold mb-3">İletişim Bilgilerimiz</h4>
+                    <p class="text-muted small mb-4">Axiom lokasyonları ve merkez yönetim ofisi koordinatları.</p>
+                    
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="fa-solid fa-location-dot text-primary mt-1 me-3 fs-5"></i>
+                        <div>
+                            <h6 class="fw-bold mb-0">Genel Merkez Ofis</h6>
+                            <p class="text-muted small m-0">Maslak, Büyükdere Caddesi No:120, İstanbul</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="fa-solid fa-phone text-primary mt-1 me-3 fs-5"></i>
+                        <div>
+                            <h6 class="fw-bold mb-0">Kurumsal İletişim Hattı</h6>
+                            <p class="text-muted small m-0">+90 (212) 555 00 00</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start">
+                        <i class="fa-solid fa-envelope text-primary mt-1 me-3 fs-5"></i>
+                        <div>
+                            <h6 class="fw-bold mb-0">E-Posta</h6>
+                            <p class="text-muted small m-0">corporate@axiomrentacar.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sağ Sütun: Form Alanı -->
+            <div class="col-md-7">
+                <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 12px;">
+                    <h4 class="fw-bold text-dark mb-3">Kurumsal Mesaj Formu</h4>
+                    
+                    @if (ViewBag.MessageSuccess != null)
+                    {
+                        <div class="alert alert-success border-0 small py-2 mb-3">
+                            <i class="fa-solid fa-circle-check me-2"></i>@ViewBag.MessageSuccess
+                        </div>
+                    }
+
+                    <form action="/Corporate/Contact" method="post">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Adınız Soyadınız</label>
+                            <input type="text" name="NameSurname" class="form-control" required placeholder="Örn: Ahmet Yılmaz">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">E-Posta Adresiniz</label>
+                            <input type="email" name="Email" class="form-control" required placeholder="ahmet@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Konu Başlığı</label>
+                            <input type="text" name="Subject" class="form-control" required placeholder="Örn: Kurumsal Filo Talebi">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Mesajınız</label>
+                            <textarea name="Message" class="form-control" rows="4" required placeholder="İletmek istediğiniz metni yazınız..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2 fw-bold rounded-3" style="background-color: #0a192f; border: none;">
+                            <i class="fa-solid fa-paper-plane me-1"></i> Mesajı Gönder
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

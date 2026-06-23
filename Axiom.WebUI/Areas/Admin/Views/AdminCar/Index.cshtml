@@ -1,0 +1,77 @@
+@model List<Axiom.EntityLayer.Concrete.Car>
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml"; // Şimdilik ortak layout'u kullanıyoruz
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h2 class="fw-bold text-dark m-0">Axiom Yönetim Paneli</h2>
+        <p class="text-muted small m-0">Filo operasyonlarını ve araç durumlarını bu ekrandan yönetebilirsiniz.</p>
+    </div>
+    <a href="/Admin/AdminCar/AddCar" class="btn btn-primary px-4 fw-bold" style="background-color: #0a192f; border: none;">
+        <i class="fa-solid fa-plus me-2"></i>Yeni Araç Ekle
+    </a>
+</div>
+
+<div class="card border-0 shadow-sm" style="border-radius: 12px; overflow: hidden;">
+    <div class="table-responsive">
+        <table class="table table-hover align-middle m-0">
+            <thead class="table-dark" style="background-color: #0f172a;">
+                <tr>
+                    <th class="ps-4">Görsel</th>
+                    <th>Araç Tanımı</th>
+                    <th>Tip / Özellikler</th>
+                    <th>KM Bilgisi</th>
+                    <th>Günlük Fiyat</th>
+                    <th>Durum</th>
+                    <th class="text-end pe-4">İşlemler</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model == null || !Model.Any())
+                {
+                    <tr>
+                        <td colspan="7" class="text-center py-5 text-muted">
+                            <i class="fa-solid fa-folder-open display-6 mb-2 d-block"></i>
+                            Sistemde kayıtlı araç bulunamadı. Yönetime başlamak için yeni bir araç ekleyin.
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td class="ps-4">
+                                <img src="@(string.IsNullOrEmpty(item.ImageUrl) ? "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=100&q=80" : item.ImageUrl)" 
+                                     class="rounded border" style="width: 70px; height: 45px; object-fit: cover;">
+                            </td>
+                            <td>
+                                <span class="fw-bold text-dark d-block">@item.Brand</span>
+                                <span class="text-muted small">@item.Model (@item.Year)</span>
+                            </td>
+                            <td>
+                                <span class="badge bg-light text-dark border me-1">@item.VehicleType</span>
+                                <span class="text-muted small">@item.FuelType / @item.TransmissionType</span>
+                            </td>
+                            <td>@item.Km.ToString("N0") KM</td>
+                            <td class="fw-bold text-success">@item.DailyPrice.ToString("N0") TL</td>
+                            <td>
+                                <span class="badge @(item.IsAvailable ? "bg-success" : "bg-danger")">
+                                    @(item.IsAvailable ? "Müsait" : "Kiralandı")
+                                </span>
+                            </td>
+                            <td class="text-end pe-4">
+                                <a href="/Admin/AdminCar/DeleteCar/@item.CarId" class="btn btn-outline-danger btn-sm rounded-3 px-3" 
+                                   onclick="return confirm('Bu aracı filodan tamamen silmek istediğinize emin misiniz?')">
+                                    <i class="fa-solid fa-trash"></i> Sil
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

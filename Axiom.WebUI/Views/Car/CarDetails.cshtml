@@ -1,0 +1,90 @@
+@model Axiom.EntityLayer.Concrete.Car
+
+@{
+    ViewData["Title"] = Model.Brand + " " + Model.Model;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <!-- Breadcrumb / Navigasyon Alanı -->
+    <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb bg-transparent p-0">
+            <li class="breadcrumb-item"><a href="/Home/Index">Ana Sayfa</a></li>
+            <li class="breadcrumb-item"><a href="/Home/Index#filo">Araç Filosu</a></li>
+            <li class="breadcrumb-item active text-dark fw-bold" aria-current="page">@Model.Brand @Model.Model</li>
+        </ol>
+    </nav>
+
+    <div class="row g-5">
+        <!-- SOL SÜTUN: Profesyonel Local PNG Resim Alanı -->
+        <div class="col-lg-7">
+            <div class="shadow-sm border-0 bg-white d-flex align-items-center justify-content-center p-4" style="border-radius: 16px; height: 450px; overflow: hidden;">
+                @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                {
+                    <img src="@Model.ImageUrl" alt="@Model.Brand @Model.Model" style="max-height: 100%; max-width: 100%; object-fit: contain;" />
+                }
+                else
+                {
+                    <div class="text-center text-muted">
+                        <i class="fa-solid fa-car-side fa-4x mb-3 text-black-50"></i>
+                        <h5>Bu Araç İçin Görsel Hazırlanıyor</h5>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- SAĞ SÜTUN: Araç Bilgileri ve Tarife Fiyatlandırması -->
+        <div class="col-lg-5">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div>
+                    <h1 class="display-5 fw-bold text-dark mb-1">@Model.Brand</h1>
+                    <h3 class="text-muted fw-normal">@Model.Model <span class="badge bg-primary bg-opacity-10 text-primary fs-6 ms-2">@Model.Year</span></h3>
+                </div>
+                <span class="badge bg-success px-3 py-2 fs-6">Müsait</span>
+            </div>
+
+            <p class="text-secondary small mb-4">Axiom Premium operasyonel kiralama güvencesiyle teknik olarak kusursuzlaştırılmış araç.</p>
+
+            <!-- Fiyatlandırma Matrisi -->
+            <div class="p-4 mb-4 text-white shadow-sm" style="background: linear-gradient(135deg, #0a192f 0%, #0f172a 100%); border-radius: 12px;">
+                <h6 class="text-uppercase tracking-wider small text-primary fw-bold mb-3">TARİFE FİYATLANDIRMASI</h6>
+                <div class="row text-center g-2">
+                    <div class="col-4 border-end border-secondary">
+                        <small class="text-muted d-block small">Saatlik</small>
+                        <span class="fw-bold text-white fs-5">@Model.HourlyPrice.ToString("N0") TL</span>
+                    </div>
+                    <div class="col-4 border-end border-secondary">
+                        <small class="text-muted d-block small">Günlük</small>
+                        <span class="fw-bold text-success fs-4">@Model.DailyPrice.ToString("N0") TL</span>
+                    </div>
+                    <div class="col-4">
+                        <small class="text-muted d-block small">Haftalık</small>
+                        <span class="fw-bold text-white fs-5">@Model.WeeklyPrice.ToString("N0") TL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teknik Özellikler Tablosu -->
+            <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 12px;">
+                <h5 class="fw-bold text-dark mb-3"><i class="fa-solid fa-circle-info text-primary me-2"></i>Teknik Özellikler</h5>
+                <table class="table table-sm table-borderless mb-0 small">
+                    <tbody>
+                        <tr class="border-bottom"><td class="text-muted py-2">Marka:</td><td class="text-end fw-bold text-dark py-2">@Model.Brand</td></tr>
+                        <tr class="border-bottom"><td class="text-muted py-2">Model:</td><td class="text-end fw-bold text-dark py-2">@Model.Model</td></tr>
+                        <tr class="border-bottom"><td class="text-muted py-2">Kilometre:</td><td class="text-end fw-bold text-dark py-2">@Model.Km.ToString("N0") KM</td></tr>
+                        <tr class="border-bottom"><td class="text-muted py-2">Yakıt Türü:</td><td class="text-end fw-bold text-dark py-2">@Model.FuelType</td></tr>
+                        <tr class="border-bottom"><td class="text-muted py-2">Vites Türü:</td><td class="text-end fw-bold text-dark py-2">@Model.TransmissionType</td></tr>
+                        <tr><td class="text-muted py-2">Kasa Tipi:</td><td class="text-end fw-bold text-dark py-2">@Model.VehicleType</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Kiralama Butonu -->
+            <div class="mt-4">
+                <a href="/Reservation/Create/@Model.CarId" class="btn btn-primary btn-lg w-100 fw-bold rounded-3 shadow" style="background-color: #0a192f; border: none;">
+                    <i class="fa-solid fa-key me-2"></i>Bu Aracı Rezervasyon Yap
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

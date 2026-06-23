@@ -1,0 +1,34 @@
+@model Axiom.EntityLayer.Concrete.User
+
+<div class="row justify-content-center py-4">
+    <div class="col-md-5">
+        <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 12px;">
+            <h4 class="fw-bold text-dark text-center mb-1">Axiom Üyelik Sistemi</h4>
+            <p class="text-muted small text-center mb-4">Yeni bir kurumsal hesap oluşturun.</p>
+
+            <form action="/Login/Register" method="post">
+                <div asp-validation-summary="All" class="alert alert-danger border-0 small py-2 mb-3" style="display: @(ViewData.ModelState.IsValid ? "none" : "block")"></div>
+
+                <div class="mb-3">
+                    <label class="form-label small fw-bold">Adınız Soyadınız</label>
+                    <input type="text" name="NameSurname" class="form-control" required placeholder="Örn: Mehmet Hakan">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label small fw-bold">E-Posta Adresiniz</label>
+                    <input type="email" name="Email" class="form-control" required placeholder="isim@ornek.com">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label small fw-bold">Güvenli Şifre</label>
+                    <input type="password" name="Password" class="form-control" required placeholder="••••••••">
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold rounded-3 mt-2" style="background-color: #0a192f; border: none;">
+                    Kayıt İşlemini Tamamla
+                </button>
+                <div class="text-center mt-3">
+                    <span class="text-muted small">Zaten hesabınız var mı? <a href="/Login/SignIn" class="text-decoration-none">Giriş Yap</a></span>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

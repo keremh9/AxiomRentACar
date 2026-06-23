@@ -1,0 +1,47 @@
+@model Axiom.EntityLayer.Concrete.Reservation
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 12px;">
+            <h3 class="fw-bold text-dark mb-1">Kiralama Talebi Oluştur</h3>
+            <p class="text-primary fw-semibold mb-4"><i class="fa-solid fa-car me-2"></i>Seçilen Araç: @ViewBag.CarInfo</p>
+
+            <form action="/Reservation/CreateReservation" method="post">
+                <input type="hidden" name="CarId" value="@ViewBag.CarId" />
+
+                <div asp-validation-summary="All" class="alert alert-danger border-0 small py-2 mb-3" style="display: @(ViewData.ModelState.IsValid ? "none" : "block")"></div>
+
+                <div class="row g-3">
+                    <div class="col-md-12">
+                        <label class="form-label small fw-bold">Adınız Soyadınız</label>
+                        <input type="text" name="NameSurname" class="form-control" required placeholder="Örn: Ahmet Yılmaz">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold">Telefon Numarası</label>
+                        <input type="tel" name="Phone" class="form-control" required placeholder="05xx xxx xx xx">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold">E-Posta Adresi</label>
+                        <input type="email" name="Email" class="form-control" required placeholder="ahmet@example.com">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold">Alış Tarihi</label>
+                        <input type="date" name="PickUpDate" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold">Teslim Tarihi</label>
+                        <input type="date" name="DropOffDate" class="form-control" required>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label small fw-bold">Rezervasyon Notu (Opsiyonel)</label>
+                        <textarea name="Note" class="form-control" rows="3" placeholder="Ek isteklerinizi belirtebilirsiniz..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-2.5 fw-bold rounded-3 mt-4" style="background-color: #0a192f; border: none;">
+                    <i class="fa-solid fa-paper-plane me-2"></i>Kiralama Talebini Gönder
+                </button>
+            </form>
+        </div>
+    </div>
+</div>

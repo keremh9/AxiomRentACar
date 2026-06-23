@@ -1,0 +1,28 @@
+<div class="row justify-content-center py-4">
+    <div class="col-md-5">
+        <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 12px;">
+            <h4 class="fw-bold text-dark text-center mb-1">Axiom Portal Girişi</h4>
+            <p class="text-muted small text-center mb-4">Kiralama süreçlerini yönetmek için erişim sağlayın.</p>
+
+            <form action="/Login/SignIn" method="post">
+                <div asp-validation-summary="All" class="alert alert-danger border-0 small py-2 mb-3" style="display: @(ViewData.ModelState.IsValid ? "none" : "block")"></div>
+
+                <div class="mb-3">
+                    <label class="form-label small fw-bold">E-Posta Adresi</label>
+                    <input type="email" name="email" class="form-control" required placeholder="isim@ornek.com">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label small fw-bold">Şifre</label>
+                    <input type="password" name="password" class="form-control" required placeholder="••••••••">
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold rounded-3 mt-2" style="background-color: #0a192f; border: none;">
+                    Sisteme Güvenli Giriş Yap
+                </button>
+                <div class="text-center mt-3">
+                    <span class="text-muted small">Henüz üye değil misiniz? <a href="/Login/Register" class="text-decoration-none">Hesap Oluştur</a></span>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

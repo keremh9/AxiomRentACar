@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Axiom.BusinessLayer/Axiom.BusinessLayer.csproj" />
+  <Project Path="Axiom.DataAccessLayer/Axiom.DataAccessLayer.csproj" />
+  <Project Path="Axiom.DtoLayer/Axiom.DtoLayer.csproj" />
+  <Project Path="Axiom.EntityLayer/Axiom.EntityLayer.csproj" />
+  <Project Path="Axiom.WebUI/Axiom.WebUI.csproj" />
+</Solution>
