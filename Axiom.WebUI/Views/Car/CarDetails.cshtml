@@ -6,7 +6,6 @@
 }
 
 <div class="container mt-5">
-    <!-- Breadcrumb / Navigasyon Alanı -->
     <nav aria-label="breadcrumb" class="mb-4">
         <ol class="breadcrumb bg-transparent p-0">
             <li class="breadcrumb-item"><a href="/Home/Index">Ana Sayfa</a></li>
@@ -16,7 +15,6 @@
     </nav>
 
     <div class="row g-5">
-        <!-- SOL SÜTUN: Profesyonel Local PNG Resim Alanı -->
         <div class="col-lg-7">
             <div class="shadow-sm border-0 bg-white d-flex align-items-center justify-content-center p-4" style="border-radius: 16px; height: 450px; overflow: hidden;">
                 @if (!string.IsNullOrEmpty(Model.ImageUrl))
@@ -33,7 +31,6 @@
             </div>
         </div>
 
-        <!-- SAĞ SÜTUN: Araç Bilgileri ve Tarife Fiyatlandırması -->
         <div class="col-lg-5">
             <div class="d-flex justify-content-between align-items-start mb-3">
                 <div>
@@ -45,7 +42,6 @@
 
             <p class="text-secondary small mb-4">Axiom Premium operasyonel kiralama güvencesiyle teknik olarak kusursuzlaştırılmış araç.</p>
 
-            <!-- Fiyatlandırma Matrisi -->
             <div class="p-4 mb-4 text-white shadow-sm" style="background: linear-gradient(135deg, #0a192f 0%, #0f172a 100%); border-radius: 12px;">
                 <h6 class="text-uppercase tracking-wider small text-primary fw-bold mb-3">TARİFE FİYATLANDIRMASI</h6>
                 <div class="row text-center g-2">
@@ -64,7 +60,6 @@
                 </div>
             </div>
 
-            <!-- Teknik Özellikler Tablosu -->
             <div class="card border-0 shadow-sm p-4 bg-white" style="border-radius: 12px;">
                 <h5 class="fw-bold text-dark mb-3"><i class="fa-solid fa-circle-info text-primary me-2"></i>Teknik Özellikler</h5>
                 <table class="table table-sm table-borderless mb-0 small">
@@ -79,9 +74,8 @@
                 </table>
             </div>
 
-            <!-- Kiralama Butonu -->
             <div class="mt-4">
-                <a href="/Reservation/Create/@Model.CarId" class="btn btn-primary btn-lg w-100 fw-bold rounded-3 shadow" style="background-color: #0a192f; border: none;">
+                <a href="/Reservation/CreateReservation/@Model.CarId" class="btn btn-primary btn-lg w-100 fw-bold rounded-3 shadow" style="background-color: #0a192f; border: none;">
                     <i class="fa-solid fa-key me-2"></i>Bu Aracı Rezervasyon Yap
                 </a>
             </div>

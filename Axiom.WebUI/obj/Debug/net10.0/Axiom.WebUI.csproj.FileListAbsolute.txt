@@ -177,6 +177,7 @@ C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\Axiom.WebUI.csproj.Cor
 C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\Axiom.WebUI.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\Axiom.WebUI.RazorAssemblyInfo.cache
 C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\Axiom.WebUI.RazorAssemblyInfo.cs
+C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\Axiom.WebUI.sourcelink.json
 C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\KER9\AxiomRentACar\Axiom.WebUI\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json

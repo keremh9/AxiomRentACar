@@ -5,6 +5,7 @@ C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\Axiom.DtoLayer.Gene
 C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\Axiom.DtoLayer.AssemblyInfoInputs.cache
 C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\Axiom.DtoLayer.AssemblyInfo.cs
 C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\Axiom.DtoLayer.csproj.CoreCompileInputs.cache
+C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\Axiom.DtoLayer.sourcelink.json
 C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\Axiom.DtoLayer.dll
 C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\refint\Axiom.DtoLayer.dll
 C:\Users\KER9\AxiomRentACar\Axiom.DtoLayer\obj\Debug\net10.0\Axiom.DtoLayer.pdb

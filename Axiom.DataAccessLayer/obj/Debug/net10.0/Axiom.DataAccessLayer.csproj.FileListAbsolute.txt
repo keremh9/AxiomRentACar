@@ -9,6 +9,7 @@ C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAc
 C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.AssemblyInfoInputs.cache
 C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.AssemblyInfo.cs
 C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.sourcelink.json
 C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.Da.8341243E.Up2Date
 C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\Axiom.DataAccessLayer.dll
 C:\Users\KER9\AxiomRentACar\Axiom.DataAccessLayer\obj\Debug\net10.0\refint\Axiom.DataAccessLayer.dll

@@ -5,6 +5,7 @@ C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\Axiom.EntityLaye
 C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\Axiom.EntityLayer.AssemblyInfoInputs.cache
 C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\Axiom.EntityLayer.AssemblyInfo.cs
 C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\Axiom.EntityLayer.csproj.CoreCompileInputs.cache
+C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\Axiom.EntityLayer.sourcelink.json
 C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\Axiom.EntityLayer.dll
 C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\refint\Axiom.EntityLayer.dll
 C:\Users\KER9\AxiomRentACar\Axiom.EntityLayer\obj\Debug\net10.0\Axiom.EntityLayer.pdb
